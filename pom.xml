@@ -1,22 +1,31 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
 	<modelVersion>4.0.0</modelVersion>
-	<groupId>uk.bl.dpt</groupId>
+	<groupId>au.gov.nla</groupId>
 	<artifactId>dptutils</artifactId>
 	<packaging>jar</packaging>
-	<version>0.0.3-SNAPSHOT</version>
+	<version>1.0.0</version>
 	<name>British Library Digital Preservation Team Utility Library</name>
 
+	<distributionManagement>
+		<repository>
+			<id>nla-public-releases</id>
+			<url>https://dev.nla.gov.au/nexus/content/repositories/nla-public/</url>
+		</repository>
+		<snapshotRepository>
+			<id>nla-public-snapshots</id>
+			<url>https://dev.nla.gov.au/nexus/content/repositories/nla-public-snapshots/</url>
+		</snapshotRepository>
+	</distributionManagement>
+
 	<properties>
-		<mainclass></mainclass>
-		<!-- <tika.version>1.5</tika.version> -->
-		<jdk.version>1.6</jdk.version>
-        <guava.version>17.0</guava.version>
-        <junit.version>4.11</junit.version>
-        <logback.version>1.1.1</logback.version>
-        <maven-compiler-plugin.version>3.1</maven-compiler-plugin.version>
-        <maven-jar-plugin.version>2.4</maven-jar-plugin.version>
-        <maven-eclipse-plugin.version>2.9</maven-eclipse-plugin.version>
+		<jdk.version>25</jdk.version>
+        <guava.version>33.6.0-jre</guava.version>
+        <junit.version>4.13.1</junit.version>
+        <logback.version>1.5.13</logback.version>
+        <maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version>
+        <maven-jar-plugin.version>3.5.0</maven-jar-plugin.version>
+        <maven-eclipse-plugin.version>2.10</maven-eclipse-plugin.version>
         <slf4j.version>1.7.6</slf4j.version>
 	</properties>
 
